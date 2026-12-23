@@ -3,128 +3,220 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Balaji Prakash R, Oracle PL/SQL Developer in Chennai. PL/SQL development, performance tuning, AWS RDS and DMS.">
 <title>Balaji Prakash R | Oracle PL/SQL Developer</title>
 <style>
-:root{--royal:#14287f;--blue:#2962e8;--gold:#c79610;--ink:#1c2440;--mute:#5a6483;--line:#e3e8f6;--soft:#f5f7ff}
+:root{--navy:#0f2160;--blue:#2451d6;--tint:#eef3ff;--gold:#b98a0c;--ink:#151b2e;--mute:#59617a;--line:#e4e8f2;--bg:#f8f9fc}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{font-family:"Segoe UI",system-ui,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
-.wrap{max-width:1080px;margin:auto;padding:0 22px}
-header{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.95);border-top:5px solid var(--royal);border-bottom:1px solid var(--line)}
-header .wrap{display:flex;justify-content:space-between;align-items:center;height:62px;gap:16px}
-.logo{font-weight:800;color:var(--royal);white-space:nowrap}.logo span{color:var(--gold)}
-nav{display:flex;gap:22px;overflow-x:auto}nav a{color:var(--mute);text-decoration:none;font-size:.93rem}nav a:hover{color:var(--blue)}
-.hero{background:linear-gradient(135deg,#fff 40%,#eaf0ff)}
-.hero .wrap{display:grid;grid-template-columns:1.15fr 1fr;gap:40px;align-items:center;padding-top:70px;padding-bottom:70px}
-.badge{display:inline-block;border:1px solid var(--line);background:#fff;border-radius:30px;padding:5px 14px;font-size:.85rem}
-.badge:before{content:"●";color:#14a06a;margin-right:8px}
-h1{font-size:clamp(2.2rem,5vw,3.5rem);line-height:1.12;color:var(--royal);margin:18px 0 8px}
-.role{font-size:1.25rem;font-weight:600;border-left:5px solid var(--gold);padding-left:12px;margin-bottom:18px}
-.hero p{color:var(--mute);max-width:54ch}
-.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-.btn{padding:11px 22px;border-radius:30px;text-decoration:none;font-weight:600;border:2px solid var(--royal);color:var(--royal)}
-.btn.fill{background:var(--royal);color:#fff}
-pre{background:#fff;border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:14px;padding:22px;font:14px/1.7 Consolas,monospace;box-shadow:0 18px 40px rgba(20,40,127,.12);overflow-x:auto}
-pre b{color:var(--blue)}pre i{color:var(--gold);font-style:normal}
-section{padding:64px 0}section.alt{background:var(--soft)}
-h2{color:var(--royal);font-size:1.8rem;margin-bottom:26px}h2:after{content:"";display:block;width:56px;height:4px;background:var(--gold);margin-top:6px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
-.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}
-.card h3{color:var(--royal);font-size:1.08rem;margin-bottom:8px}
-.card p,.card li{color:var(--mute);font-size:.95rem}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
-.chips span{border:1px solid #c5d4fb;border-radius:20px;padding:3px 12px;font-size:.86rem;color:var(--royal);background:#fff}
-.job{border-left:3px solid var(--blue);padding:0 0 30px 22px;position:relative}
-.job:before{content:"";position:absolute;left:-8px;top:6px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--gold)}
-.job h3{color:var(--royal)}.job small{color:var(--mute);display:block;margin-bottom:8px}.job ul{padding-left:18px;color:var(--mute)}
-footer{background:var(--royal);color:#fff;text-align:center;padding:46px 22px;border-top:5px solid var(--gold)}
-footer a{color:#fff;margin:0 12px}
-@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}nav{display:none}}
+html{scroll-behavior:smooth;scroll-padding-top:66px}
+body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.65}
+a{color:var(--blue)}
+.wrap{max-width:1040px;margin:auto;padding:0 24px}
+header{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.94);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:66px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--navy);text-decoration:none;white-space:nowrap}
+.brand i{font-style:normal;display:grid;place-items:center;width:34px;height:34px;border-radius:8px;background:var(--navy);color:#fff;font-size:.82rem;letter-spacing:.5px}
+nav{display:flex;gap:28px}
+nav a{color:var(--mute);text-decoration:none;font-size:.92rem;font-weight:500}nav a:hover{color:var(--navy)}
+.hero{border-bottom:1px solid var(--line);background:radial-gradient(900px 420px at 92% 0,#e3ebff,transparent 70%),#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:56px;align-items:center;padding-top:76px;padding-bottom:64px}
+.eyebrow{font-size:.78rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--blue)}
+h1{font-size:clamp(2.3rem,5.4vw,3.6rem);line-height:1.1;letter-spacing:-1px;color:var(--navy);margin:12px 0 14px}
+.lead{font-size:1.13rem;color:var(--mute);max-width:54ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{padding:11px 24px;border-radius:8px;text-decoration:none;font-weight:600;font-size:.95rem;border:1px solid var(--line);background:#fff;color:var(--navy);overflow-wrap:anywhere}
+.btn:hover{border-color:var(--navy)}
+.btn.fill{background:var(--navy);border-color:var(--navy);color:#fff}
+.glance{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 20px 50px rgba(15,33,96,.08);overflow:hidden}
+.glance h2{font-size:.78rem;letter-spacing:1.6px;text-transform:uppercase;color:#fff;background:var(--navy);padding:13px 22px}
+.glance dl{padding:6px 22px 12px}
+.glance dl div{padding:12px 0;border-bottom:1px solid var(--line)}.glance dl div:last-child{border:0}
+dt{font-size:.78rem;color:var(--mute)}dd{font-weight:600}
+.open:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#12935f;margin-right:8px}
+.stats{border-bottom:1px solid var(--line);background:var(--bg)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;padding-top:26px;padding-bottom:26px}
+.stats b{display:block;font-size:1.6rem;color:var(--navy);line-height:1.25}
+.stats span{font-size:.86rem;color:var(--mute)}
+section{padding:76px 0}section.alt{background:var(--bg);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.title{margin-bottom:36px}
+.title h2{font-size:1.9rem;letter-spacing:-.5px;color:var(--navy);margin-top:4px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:48px}
+.two p{color:var(--mute);margin-bottom:14px}
+.focus{list-style:none;display:grid;gap:14px}
+.focus li{border-left:3px solid var(--gold);padding:2px 0 2px 18px}
+.focus b{display:block;color:var(--navy)}.focus span{color:var(--mute);font-size:.95rem}
+.job{display:grid;grid-template-columns:220px minmax(0,1fr);gap:32px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:30px;margin-bottom:18px}
+.when{font-size:.88rem;color:var(--mute)}.when b{display:block;color:var(--navy);font-size:1.05rem}
+.job h3{color:var(--navy);font-size:1.15rem;margin-bottom:10px}
+.job ul{padding-left:18px;color:var(--mute)}.job li{margin-bottom:5px}
+.award{display:inline-block;margin-top:12px;font-size:.86rem;font-weight:600;color:#7a5a00;background:#fbf2d8;border-radius:6px;padding:5px 12px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);border-top:3px solid var(--navy);border-radius:12px;padding:24px;background:#fff;transition:box-shadow .2s,transform .2s}
+.card:hover{box-shadow:0 16px 36px rgba(15,33,96,.1);transform:translateY(-3px)}
+.card h3{color:var(--navy);font-size:1.08rem;line-height:1.35;margin-bottom:10px}
+.card p{color:var(--mute);font-size:.94rem;margin-bottom:12px}
+.card ul{color:var(--mute);font-size:.9rem;padding-left:18px;margin-bottom:18px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.tags span,.chips span{font-size:.82rem;font-weight:500;background:var(--tint);color:var(--navy);border-radius:6px;padding:4px 11px}
+.note{font-size:.88rem;color:var(--mute);margin-top:18px}
+.skills{background:#fff;border:1px solid var(--line);border-radius:14px}
+.row{display:grid;grid-template-columns:220px minmax(0,1fr);gap:24px;padding:20px 28px;border-bottom:1px solid var(--line)}.row:last-child{border:0}
+.row h3{font-size:.95rem;color:var(--navy)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.edu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.edu div{border:1px solid var(--line);border-radius:12px;padding:24px}
+.edu h3{color:var(--navy);font-size:1.05rem}.edu p{color:var(--mute);font-size:.93rem}
+footer{background:var(--navy);color:#fff;padding:60px 0 26px}
+footer .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px}
+footer h2{font-size:1.6rem}footer p{color:#c3ccec}
+footer .btns{margin:0}
+footer .btn{border-color:rgba(255,255,255,.35);background:transparent;color:#fff}
+footer .btn.fill{background:#fff;border-color:#fff;color:var(--navy)}
+footer small{display:block;border-top:1px solid rgba(255,255,255,.15);margin-top:40px;padding-top:20px;color:#a9b4da}
+@media(max-width:860px){
+  nav{display:none}
+  .hero .wrap,.two,.job,.cards,.row,.edu{grid-template-columns:minmax(0,1fr)}
+  .hero .wrap{gap:32px;padding-top:48px;padding-bottom:48px}
+  .stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stats b{font-size:1.25rem}
+  .job{gap:12px;padding:22px}
+  .row{gap:10px;padding:18px}
+  section{padding:56px 0}
+}
 </style>
 </head>
 <body>
 <header><div class="wrap">
-  <div class="logo">Balaji Prakash<span> R</span></div>
-  <nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#tools">Tools</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+  <a class="brand" href="#top"><i>BP</i>Balaji Prakash R</a>
+  <nav><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
 </div></header>
 
-<div class="hero"><div class="wrap">
+<div class="hero" id="top"><div class="wrap">
   <div>
-    <span class="badge">Open to work · Chennai / Hybrid / Remote</span>
+    <div class="eyebrow">Oracle PL/SQL Developer</div>
     <h1>Balaji Prakash R</h1>
-    <div class="role">Oracle PL/SQL Developer</div>
-    <p>4 years with Oracle 11g, 12c and 19c on a Warehouse Management System. I maintain PL/SQL code, tune slow queries, support production and build small tools that take the manual work out of daily database tasks.</p>
-    <div class="btns"><a class="btn fill" href="#tools">See my tools</a><a class="btn" href="#contact">Contact me</a></div>
+    <p class="lead">I develop and maintain PL/SQL for Warehouse Management Systems, tune slow queries, support production databases and automate routine database work.</p>
+    <div class="btns">
+      <a class="btn fill" href="mailto:balajiprakashravi@gmail.com">Email me</a>
+      <a class="btn" href="https://www.linkedin.com/in/balajiprakashravi46">LinkedIn</a>
+      <a class="btn" href="#projects">View projects</a>
+    </div>
   </div>
-<pre><b>SELECT</b> name, role, focus
-  <b>FROM</b> developers
- <b>WHERE</b> skill <b>IN</b> (<i>'PL/SQL'</i>, <i>'Tuning'</i>, <i>'AWS'</i>)
-   <b>AND</b> open_to_work = <i>'Y'</i>;
+  <aside class="glance">
+    <h2>At a glance</h2>
+    <dl>
+      <div><dt>Current role</dt><dd>Database Analyst, Softeon</dd></div>
+      <div><dt>Location</dt><dd>Chennai, India</dd></div>
+      <div><dt>Work preference</dt><dd>On-site, hybrid or remote</dd></div>
+      <div><dt>Status</dt><dd class="open">Open to opportunities</dd></div>
+    </dl>
+  </aside>
+</div></div>
 
-NAME    Balaji Prakash R
-ROLE    PL/SQL Developer
-FOCUS   Performance &amp; Automation
-
-1 row selected.</pre>
+<div class="stats"><div class="wrap">
+  <div><b>4 years</b><span>Oracle database experience</span></div>
+  <div><b>11g · 12c · 19c</b><span>Oracle versions</span></div>
+  <div><b>AWS</b><span>RDS and DMS</span></div>
+  <div><b>3 tools</b><span>Built to automate daily tasks</span></div>
 </div></div>
 
 <section id="about"><div class="wrap">
-  <h2>About me</h2>
-  <div class="grid">
-    <div class="card"><h3>PL/SQL development</h3><p>Enhancing and maintaining stored procedures, functions, packages and triggers; SQL with joins, subqueries, analytical functions and Dynamic SQL.</p></div>
-    <div class="card"><h3>Performance tuning</h3><p>Explain Plan, hints, indexing, statistics gathering, index rebuilds and table defragmentation.</p></div>
-    <div class="card"><h3>Production and cloud</h3><p>24x7 support, ORA error troubleshooting, data migration, AWS RDS and DMS.</p></div>
-  </div>
-</div></section>
-
-<section id="skills" class="alt"><div class="wrap">
-  <h2>Skills</h2>
-  <div class="grid">
-    <div class="card"><h3>Database</h3><div class="chips"><span>Oracle 11g/12c/19c</span><span>SQL</span><span>PL/SQL</span><span>PostgreSQL (L1)</span><span>SQL Server (L1)</span></div></div>
-    <div class="card"><h3>PL/SQL objects</h3><div class="chips"><span>Procedures</span><span>Functions</span><span>Packages</span><span>Triggers</span><span>Views</span><span>Materialized Views</span><span>Sequences</span><span>DB Links</span></div></div>
-    <div class="card"><h3>Tuning</h3><div class="chips"><span>Explain Plan</span><span>Hints</span><span>Indexing</span><span>Gather Stats</span><span>SolarWinds DPA</span></div></div>
-    <div class="card"><h3>Cloud and tools</h3><div class="chips"><span>AWS RDS</span><span>AWS DMS</span><span>S3</span><span>CloudWatch</span><span>Data Pump</span><span>SQL Developer</span><span>Linux</span></div></div>
-  </div>
-</div></section>
-
-<section id="tools"><div class="wrap">
-  <h2>Tools I built with Claude AI</h2>
-  <div class="grid">
-    <div class="card"><h3>Deadlock Finder</h3><p>Read-only desktop tool that finds deadlocks in Oracle, SQL Server and PostgreSQL, showing which sessions blocked each other with SQL and rows.</p><div class="chips"><span>Java</span><span>JDBC</span></div></div>
-    <div class="card"><h3>Oracle Defragmentation Tool</h3><p>Defragments tables over multiple connections and rebuilds indexes, with pre-checks, cancel support, report and log.</p><div class="chips"><span>Python</span><span>Oracle</span></div></div>
-    <div class="card"><h3>Oracle Automated Schema Refresh Tool</h3><p>Desktop tool that automates the routine task of refreshing Oracle schemas between environments.</p><div class="chips"><span>Oracle</span><span>Automation</span></div></div>
+  <div class="title"><div class="eyebrow">About</div><h2>Professional summary</h2></div>
+  <div class="two">
+    <div>
+      <p>PL/SQL Developer with 4 years of experience on Oracle 11g, 12c and 19c, working on Warehouse Management Systems for logistics and retail clients.</p>
+      <p>My work covers code enhancement, performance tuning, cloud database operations and production support.</p>
+    </div>
+    <ul class="focus">
+      <li><b>PL/SQL development</b><span>Stored procedures, functions, packages, triggers, analytical functions and Dynamic SQL.</span></li>
+      <li><b>Performance tuning</b><span>Explain Plan, hints, indexing, statistics, index rebuilds and table defragmentation.</span></li>
+      <li><b>Production and cloud</b><span>24x7 support, ORA error resolution, data migration, AWS RDS and DMS.</span></li>
+    </ul>
   </div>
 </div></section>
 
 <section id="experience" class="alt"><div class="wrap">
-  <h2>Experience</h2>
-  <div class="job"><h3>Database Analyst / PL/SQL Developer · Softeon</h3><small>Dec 2022 – Present · Chennai</small>
-    <ul>
-      <li>Enhance and maintain PL/SQL procedures, functions, packages and triggers.</li>
-      <li>Tune queries and maintain tables and indexes.</li>
-      <li>Manage AWS RDS instances and DMS replication.</li>
-      <li>Received the Cheers Award for team collaboration and technical innovation.</li>
-    </ul></div>
-  <div class="job"><h3>Associate Consultant · Capgemini</h3><small>Jun 2021 – Dec 2021 · Chennai</small>
-    <ul>
-      <li>Developed PL/SQL modules for a KYC and customer data system.</li>
-      <li>Tuned SQL queries and took part in code reviews and data migration.</li>
-    </ul></div>
+  <div class="title"><div class="eyebrow">Career</div><h2>Experience</h2></div>
+  <article class="job">
+    <div class="when"><b>Softeon</b>Dec 2022 – Present<br>Chennai</div>
+    <div>
+      <h3>Database Analyst / PL/SQL Developer</h3>
+      <ul>
+        <li>Develop and optimize PL/SQL procedures, packages, triggers and functions for enterprise clients.</li>
+        <li>Administer AWS RDS for Oracle: provisioning, snapshots and storage upgrades.</li>
+        <li>Manage and troubleshoot AWS DMS replication tasks.</li>
+        <li>Design and maintain tables, indexes and views, and lead schema migrations.</li>
+        <li>Tune SQL using hints, Explain Plan and statistics gathering.</li>
+        <li>Provide L1 support for SQL Server and PostgreSQL.</li>
+      </ul>
+      <span class="award">Cheers Award · teamwork and technical innovation</span>
+    </div>
+  </article>
+  <article class="job">
+    <div class="when"><b>Capgemini</b>Jun 2021 – Dec 2021<br>Chennai</div>
+    <div>
+      <h3>Associate Consultant</h3>
+      <ul>
+        <li>Developed PL/SQL modules for a KYC and customer data management system.</li>
+        <li>Tuned SQL queries to improve transaction response times.</li>
+        <li>Took part in code reviews, testing and production data migration.</li>
+      </ul>
+    </div>
+  </article>
 </div></section>
 
-<section id="education"><div class="wrap">
-  <h2>Education</h2>
-  <div class="grid">
-    <div class="card"><h3>Master of Computer Applications</h3><p>Hindustan College of Arts and Science, Chennai · 2022 – 2025</p></div>
-    <div class="card"><h3>Bachelor of Computer Applications</h3><p>Annai College of Arts and Science, Kumbakonam · 2015 – 2018</p></div>
+<section id="projects"><div class="wrap">
+  <div class="title"><div class="eyebrow">Projects</div><h2>Database automation tools</h2></div>
+  <div class="cards">
+    <article class="card">
+      <h3>Deadlock Finder</h3>
+      <p>Read-only desktop tool that finds deadlocks in Oracle, SQL Server and PostgreSQL.</p>
+      <ul><li>Search by date and time range</li><li>Shows sessions, SQL and rows involved</li><li>Text report download</li></ul>
+      <div class="tags"><span>Java</span><span>JDBC</span></div>
+    </article>
+    <article class="card">
+      <h3>Oracle Defragmentation Tool</h3>
+      <p>Desktop tool that defragments Oracle tables and rebuilds their indexes.</p>
+      <ul><li>Multiple parallel connections</li><li>Pre-checks for sessions and privileges</li><li>Cancel, report and log</li></ul>
+      <div class="tags"><span>Python</span><span>Oracle</span></div>
+    </article>
+    <article class="card">
+      <h3>Oracle Automated Schema Refresh Tool</h3>
+      <p>Desktop tool that automates the routine task of refreshing Oracle schemas between environments.</p>
+      <div class="tags"><span>Oracle</span><span>Automation</span></div>
+    </article>
+  </div>
+  <p class="note">Built with Claude AI.</p>
+</div></section>
+
+<section id="skills" class="alt"><div class="wrap">
+  <div class="title"><div class="eyebrow">Expertise</div><h2>Technical skills</h2></div>
+  <div class="skills">
+    <div class="row"><h3>Databases</h3><div class="chips"><span>Oracle 11g / 12c / 19c</span><span>PostgreSQL (L1)</span><span>SQL Server (L1)</span></div></div>
+    <div class="row"><h3>PL/SQL</h3><div class="chips"><span>Procedures</span><span>Functions</span><span>Packages</span><span>Triggers</span><span>Views</span><span>Materialized Views</span><span>Sequences</span><span>DB Links</span><span>Dynamic SQL</span></div></div>
+    <div class="row"><h3>Performance</h3><div class="chips"><span>Explain Plan</span><span>Hints</span><span>Indexing</span><span>Gather Stats</span><span>SolarWinds DPA</span></div></div>
+    <div class="row"><h3>Cloud</h3><div class="chips"><span>AWS RDS</span><span>AWS DMS</span><span>S3</span><span>CloudWatch</span></div></div>
+    <div class="row"><h3>Tools</h3><div class="chips"><span>SQL Developer</span><span>Data Pump</span><span>Linux</span></div></div>
   </div>
 </div></section>
 
-<footer id="contact">
-  <h3>Let's work together</h3>
-  <p style="margin:10px 0">Chennai, India · English, Tamil, Telugu</p>
-  <a href="mailto:balajiprakashravi@gmail.com">balajiprakashravi@gmail.com</a>
-  <a href="https://www.linkedin.com/in/balajiprakashravi46">LinkedIn</a>
-</footer>
+<section id="education"><div class="wrap">
+  <div class="title"><div class="eyebrow">Qualifications</div><h2>Education</h2></div>
+  <div class="edu">
+    <div><h3>Master of Computer Applications</h3><p>Hindustan College of Arts and Science, Chennai<br>2022 – 2025</p></div>
+    <div><h3>Bachelor of Computer Applications</h3><p>Annai College of Arts and Science, Kumbakonam<br>2015 – 2018</p></div>
+  </div>
+</div></section>
+
+<footer id="contact"><div class="wrap">
+  <div class="top">
+    <div><h2>Get in touch</h2><p>Open to Oracle PL/SQL Developer and database roles.</p></div>
+    <div class="btns">
+      <a class="btn fill" href="mailto:balajiprakashravi@gmail.com">balajiprakashravi@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/balajiprakashravi46">LinkedIn</a>
+    </div>
+  </div>
+  <small>© 2026 Balaji Prakash R · Chennai, India · English, Tamil, Telugu</small>
+</div></footer>
 </body>
 </html>
