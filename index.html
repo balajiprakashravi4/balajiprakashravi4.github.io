@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Balaji Prakash R | Oracle PL/SQL Developer</title>
+<style>
+:root{--royal:#14287f;--blue:#2962e8;--gold:#c79610;--ink:#1c2440;--mute:#5a6483;--line:#e3e8f6;--soft:#f5f7ff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font-family:"Segoe UI",system-ui,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+.wrap{max-width:1080px;margin:auto;padding:0 22px}
+header{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.95);border-top:5px solid var(--royal);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:62px;gap:16px}
+.logo{font-weight:800;color:var(--royal);white-space:nowrap}.logo span{color:var(--gold)}
+nav{display:flex;gap:22px;overflow-x:auto}nav a{color:var(--mute);text-decoration:none;font-size:.93rem}nav a:hover{color:var(--blue)}
+.hero{background:linear-gradient(135deg,#fff 40%,#eaf0ff)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr 1fr;gap:40px;align-items:center;padding-top:70px;padding-bottom:70px}
+.badge{display:inline-block;border:1px solid var(--line);background:#fff;border-radius:30px;padding:5px 14px;font-size:.85rem}
+.badge:before{content:"●";color:#14a06a;margin-right:8px}
+h1{font-size:clamp(2.2rem,5vw,3.5rem);line-height:1.12;color:var(--royal);margin:18px 0 8px}
+.role{font-size:1.25rem;font-weight:600;border-left:5px solid var(--gold);padding-left:12px;margin-bottom:18px}
+.hero p{color:var(--mute);max-width:54ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{padding:11px 22px;border-radius:30px;text-decoration:none;font-weight:600;border:2px solid var(--royal);color:var(--royal)}
+.btn.fill{background:var(--royal);color:#fff}
+pre{background:#fff;border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:14px;padding:22px;font:14px/1.7 Consolas,monospace;box-shadow:0 18px 40px rgba(20,40,127,.12);overflow-x:auto}
+pre b{color:var(--blue)}pre i{color:var(--gold);font-style:normal}
+section{padding:64px 0}section.alt{background:var(--soft)}
+h2{color:var(--royal);font-size:1.8rem;margin-bottom:26px}h2:after{content:"";display:block;width:56px;height:4px;background:var(--gold);margin-top:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{color:var(--royal);font-size:1.08rem;margin-bottom:8px}
+.card p,.card li{color:var(--mute);font-size:.95rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.chips span{border:1px solid #c5d4fb;border-radius:20px;padding:3px 12px;font-size:.86rem;color:var(--royal);background:#fff}
+.job{border-left:3px solid var(--blue);padding:0 0 30px 22px;position:relative}
+.job:before{content:"";position:absolute;left:-8px;top:6px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--gold)}
+.job h3{color:var(--royal)}.job small{color:var(--mute);display:block;margin-bottom:8px}.job ul{padding-left:18px;color:var(--mute)}
+footer{background:var(--royal);color:#fff;text-align:center;padding:46px 22px;border-top:5px solid var(--gold)}
+footer a{color:#fff;margin:0 12px}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}nav{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="logo">Balaji Prakash<span> R</span></div>
+  <nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#tools">Tools</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<div class="hero"><div class="wrap">
+  <div>
+    <span class="badge">Open to work · Chennai / Hybrid / Remote</span>
+    <h1>Balaji Prakash R</h1>
+    <div class="role">Oracle PL/SQL Developer</div>
+    <p>4 years with Oracle 11g, 12c and 19c on a Warehouse Management System. I maintain PL/SQL code, tune slow queries, support production and build small tools that take the manual work out of daily database tasks.</p>
+    <div class="btns"><a class="btn fill" href="#tools">See my tools</a><a class="btn" href="#contact">Contact me</a></div>
+  </div>
+<pre><b>SELECT</b> name, role, focus
+  <b>FROM</b> developers
+ <b>WHERE</b> skill <b>IN</b> (<i>'PL/SQL'</i>, <i>'Tuning'</i>, <i>'AWS'</i>)
+   <b>AND</b> open_to_work = <i>'Y'</i>;
+
+NAME    Balaji Prakash R
+ROLE    PL/SQL Developer
+FOCUS   Performance &amp; Automation
+
+1 row selected.</pre>
+</div></div>
+
+<section id="about"><div class="wrap">
+  <h2>About me</h2>
+  <div class="grid">
+    <div class="card"><h3>PL/SQL development</h3><p>Enhancing and maintaining stored procedures, functions, packages and triggers; SQL with joins, subqueries, analytical functions and Dynamic SQL.</p></div>
+    <div class="card"><h3>Performance tuning</h3><p>Explain Plan, hints, indexing, statistics gathering, index rebuilds and table defragmentation.</p></div>
+    <div class="card"><h3>Production and cloud</h3><p>24x7 support, ORA error troubleshooting, data migration, AWS RDS and DMS.</p></div>
+  </div>
+</div></section>
+
+<section id="skills" class="alt"><div class="wrap">
+  <h2>Skills</h2>
+  <div class="grid">
+    <div class="card"><h3>Database</h3><div class="chips"><span>Oracle 11g/12c/19c</span><span>SQL</span><span>PL/SQL</span><span>PostgreSQL (L1)</span><span>SQL Server (L1)</span></div></div>
+    <div class="card"><h3>PL/SQL objects</h3><div class="chips"><span>Procedures</span><span>Functions</span><span>Packages</span><span>Triggers</span><span>Views</span><span>Materialized Views</span><span>Sequences</span><span>DB Links</span></div></div>
+    <div class="card"><h3>Tuning</h3><div class="chips"><span>Explain Plan</span><span>Hints</span><span>Indexing</span><span>Gather Stats</span><span>SolarWinds DPA</span></div></div>
+    <div class="card"><h3>Cloud and tools</h3><div class="chips"><span>AWS RDS</span><span>AWS DMS</span><span>S3</span><span>CloudWatch</span><span>Data Pump</span><span>SQL Developer</span><span>Linux</span></div></div>
+  </div>
+</div></section>
+
+<section id="tools"><div class="wrap">
+  <h2>Tools I built with Claude AI</h2>
+  <div class="grid">
+    <div class="card"><h3>Deadlock Finder</h3><p>Read-only desktop tool that finds deadlocks in Oracle, SQL Server and PostgreSQL, showing which sessions blocked each other with SQL and rows.</p><div class="chips"><span>Java</span><span>JDBC</span></div></div>
+    <div class="card"><h3>Oracle Defragmentation Tool</h3><p>Defragments tables over multiple connections and rebuilds indexes, with pre-checks, cancel support, report and log.</p><div class="chips"><span>Python</span><span>Oracle</span></div></div>
+    <div class="card"><h3>Oracle Automated Schema Refresh Tool</h3><p>Desktop tool that automates the routine task of refreshing Oracle schemas between environments.</p><div class="chips"><span>Oracle</span><span>Automation</span></div></div>
+  </div>
+</div></section>
+
+<section id="experience" class="alt"><div class="wrap">
+  <h2>Experience</h2>
+  <div class="job"><h3>Database Analyst / PL/SQL Developer · Softeon</h3><small>Dec 2022 – Present · Chennai</small>
+    <ul>
+      <li>Enhance and maintain PL/SQL procedures, functions, packages and triggers.</li>
+      <li>Tune queries and maintain tables and indexes.</li>
+      <li>Manage AWS RDS instances and DMS replication.</li>
+      <li>Received the Cheers Award for team collaboration and technical innovation.</li>
+    </ul></div>
+  <div class="job"><h3>Associate Consultant · Capgemini</h3><small>Jun 2021 – Dec 2021 · Chennai</small>
+    <ul>
+      <li>Developed PL/SQL modules for a KYC and customer data system.</li>
+      <li>Tuned SQL queries and took part in code reviews and data migration.</li>
+    </ul></div>
+</div></section>
+
+<section id="education"><div class="wrap">
+  <h2>Education</h2>
+  <div class="grid">
+    <div class="card"><h3>Master of Computer Applications</h3><p>Hindustan College of Arts and Science, Chennai · 2022 – 2025</p></div>
+    <div class="card"><h3>Bachelor of Computer Applications</h3><p>Annai College of Arts and Science, Kumbakonam · 2015 – 2018</p></div>
+  </div>
+</div></section>
+
+<footer id="contact">
+  <h3>Let's work together</h3>
+  <p style="margin:10px 0">Chennai, India · English, Tamil, Telugu</p>
+  <a href="mailto:balajiprakashravi@gmail.com">balajiprakashravi@gmail.com</a>
+  <a href="https://www.linkedin.com/in/balajiprakashravi46">LinkedIn</a>
+</footer>
+</body>
+</html>
